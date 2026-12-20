@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="840" alt="Sanchayan Bera, Computer Science and Engineering. Exam software and developer tools.">
+  <img src="./assets/profile-banner.svg" width="840" alt="Sanchayan Bera · AI and ML · IoT and Robotics · Full-Stack Developer">
 </p>
 
 <p align="center">
