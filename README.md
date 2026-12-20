@@ -3,10 +3,17 @@
 </p>
 
 <p align="center">
+  <a href="#about-me">About me</a> ·
   <a href="#featured-project">Featured project</a> ·
   <a href="#engineering-focus">Engineering focus</a> ·
   <a href="#github-activity">GitHub activity</a>
 </p>
+
+## About me
+
+<img src="./assets/sih-2025.svg" width="840" alt="Smart India Hackathon 2025 Winner with BIT Igniters.">
+
+🏆 **Smart India Hackathon 2025 Winner · BIT Igniters**
 
 I’m a CSE student building software around practical workflows. My current work centers on quiz delivery, question-bank management and developer utilities with clear documentation and repeatable tests.
 
