@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="132" viewBox="0 0 840 132" role="img" aria-labelledby="label">
+<title id="label">GitHub activity · repositories, contributions, and achievements</title>
+<defs><linearGradient id="obsidian"><stop stop-color="#0B0F19"/><stop offset="1" stop-color="#172B4C"/></linearGradient><pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" stroke="#74a6ff" opacity=".18" fill="none"/></pattern></defs>
+<style>@media(prefers-reduced-motion:reduce){.cinematic-lights{display:none}}</style>
+<rect x="1" y="1" width="838" height="130" rx="16" fill="url(#obsidian)" stroke="#395e93" stroke-width="2"/>
+<path d="M434 11h386v110H434z" fill="url(#grid)"/>
+<g fill="none" stroke="#3B82F6" stroke-width="2"><path d="M466 66h328m-263 0 42-33h113l47 33m-143 0 39 33h82"/></g>
+<g fill="#0D1117" stroke="#00F5D4" stroke-width="2"><circle cx="466" cy="66" r="7"/><circle cx="531" cy="66" r="7"/><circle cx="590" cy="66" r="7"/><circle cx="685" cy="33" r="7"/><circle cx="712" cy="99" r="7"/><circle cx="794" cy="66" r="7"/></g>
+<circle class="cinematic-lights" r="4" fill="#a6fff5"><animateMotion path="M466 66h65l42-33h113l47 33h61" dur="5.6s" repeatCount="indefinite"/></circle>
+<text x="33" y="66" fill="#f2faff" font-family="system-ui,sans-serif" font-size="39" font-weight="730">GitHub activity</text><text x="35" y="97" fill="#b9d4f5" font-family="system-ui,sans-serif" font-size="19">Repositories · Contributions · Achievements</text>
+</svg>
