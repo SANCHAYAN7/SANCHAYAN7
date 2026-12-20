@@ -3,29 +3,32 @@
 </p>
 
 <p align="center">
+  <a href="#featured-project">Quiznexa</a> ·
   <a href="#about-me">About me</a> ·
-  <a href="#selected-work">Selected work</a> ·
+  <a href="#developer-tools">Developer tools</a> ·
   <a href="#engineering-focus">Engineering focus</a> ·
   <a href="#connect">Connect</a>
 </p>
+
+**🏆 Smart India Hackathon 2025 Winner** · Computer Science & Engineering student
+
+## Featured project
+
+<a href="https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application">
+  <img src="./assets/quiznexa-card.svg" width="840" alt="Quiznexa workflow. Teachers prepare questions and schedule exams. Students complete exams and submit answers.">
+</a>
+
+**Quiznexa** gives teachers a place to prepare question banks and schedule exams, and gives students a place to complete and submit them.
+
+[Explore the source](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application) · [View releases](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application/releases)
 
 ## About me
 
 <img src="./assets/sih-2025.svg" width="840" alt="Smart India Hackathon 2025 Winner.">
 
-🏆 **Smart India Hackathon 2025 Winner**
+I build exam software and developer utilities with repeatable tests and clear documentation.
 
-I’m a CSE student building software around practical workflows. My current work centers on quiz delivery, question-bank management and developer utilities with clear documentation and repeatable tests.
-
-## Selected work
-
-<a href="https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application">
-  <img src="./assets/quiznexa-card.svg" width="840" alt="Quiznexa, a quiz and question bank application for teachers and students.">
-</a>
-
-**Quiznexa** brings quiz delivery and question-bank management together for teachers and students.
-
-[Explore the source](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application) · [View releases](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application/releases)
+## Developer tools
 
 ### Line Endings Checker
 
@@ -38,12 +41,6 @@ A small Python CLI that checks files for carriage returns without loading the wh
 ## Engineering focus
 
 <img src="./assets/portfolio-stack.svg" width="840" alt="Portfolio focus: Python, Java, TypeScript and SQL.">
-
-| Area | Focus |
-| --- | --- |
-| Developer tools | Python utilities for data validation and repeatable checks |
-| Application development | Java projects with clear interfaces and tests |
-| Web and data | TypeScript applications and SQL-backed workflows |
 
 ## GitHub activity
 
