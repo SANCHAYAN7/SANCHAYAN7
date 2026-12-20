@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" width="840" alt="Sanchayan Bera, CSE student and Smart India Hackathon 2025 Winner with BIT Igniters.">
+  <img src="./assets/profile-banner.svg" width="840" alt="Sanchayan Bera, Computer Science and Engineering. Exam software and developer tools.">
 </p>
 
 <p align="center">
@@ -11,9 +11,9 @@
 
 ## About me
 
-<img src="./assets/sih-2025.svg" width="840" alt="Smart India Hackathon 2025 Winner with BIT Igniters.">
+<img src="./assets/sih-2025.svg" width="840" alt="Smart India Hackathon 2025 Winner.">
 
-🏆 **Smart India Hackathon 2025 Winner · BIT Igniters**
+🏆 **Smart India Hackathon 2025 Winner**
 
 I’m a CSE student building software around practical workflows. My current work centers on quiz delivery, question-bank management and developer utilities with clear documentation and repeatable tests.
 
