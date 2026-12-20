@@ -1,24 +1,34 @@
-![Sanchayan Bera · Computer Science and Engineering](./assets/profile-banner.svg)
+<p align="center">
+  <img src="./assets/profile-banner.svg" width="840" alt="Sanchayan Bera, Computer Science and Engineering. Exam software and developer tools.">
+</p>
 
-# Sanchayan Bera
+<p align="center">
+  <a href="#featured-project">Featured project</a> ·
+  <a href="#engineering-focus">Engineering focus</a> ·
+  <a href="#github-activity">GitHub activity</a>
+</p>
 
-I’m a CSE student building software around practical workflows. My current focus is exam software, developer tools, and small projects with clear documentation and repeatable tests.
+I’m a CSE student building software around practical workflows. My current work centers on quiz delivery, question-bank management and developer utilities with clear documentation and repeatable tests.
 
 ## Featured project
 
-### Quiznexa · Quiz and Question Bank Application
+<a href="https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application">
+  <img src="./assets/quiznexa-card.svg" width="840" alt="Quiznexa, a quiz and question bank application for teachers and students.">
+</a>
 
-Quiznexa brings quiz delivery and question-bank management into one project for teachers and students. It’s where I work on application development and the workflows around running an exam.
+**Quiznexa** brings quiz delivery and question-bank management together for teachers and students.
 
-[Browse the source](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application) · [See releases](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application/releases)
+[Explore the source](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application) · [View releases](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application/releases)
 
-## What I’m building next
+## Engineering focus
+
+<img src="./assets/portfolio-stack.svg" width="840" alt="Portfolio focus: Python, Java, TypeScript and SQL.">
 
 | Area | Focus |
 | --- | --- |
-| Developer tools | Python utilities for validating data and automating repetitive checks |
-| Application development | Java projects with clear interfaces and repeatable tests |
-| Web applications and data | TypeScript and SQL where the project calls for them |
+| Developer tools | Python utilities for data validation and repeatable checks |
+| Application development | Java projects with clear interfaces and tests |
+| Web and data | TypeScript applications and SQL-backed workflows |
 
 ## GitHub activity
 
