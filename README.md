@@ -29,6 +29,8 @@ I’m a CSE student building software around practical workflows. My current wor
 
 ### Line Endings Checker
 
+[![Line Endings Checker · Python CLI](./assets/line-checker.svg)](https://github.com/SANCHAYAN7/line-endings-sandbox)
+
 A small Python CLI that checks files for carriage returns without loading the whole file into memory. Its tests cover clean input, carriage returns, and missing files.
 
 [Source and tests](https://github.com/SANCHAYAN7/line-endings-sandbox)
@@ -49,10 +51,15 @@ A small Python CLI that checks files for carriage returns without loading the wh
 
 ## Connect
 
-| Platform | Profile |
-| --- | --- |
-| LinkedIn | [Sanchayan Bera](https://www.linkedin.com/in/sanchayan-bera-915293359/) |
-| X | [@SanchayanU](https://x.com/SanchayanU) |
-| Instagram | [@Its_webworld](https://www.instagram.com/Its_webworld/) |
-| BIT Igniters on Instagram | [@bitigniters](https://www.instagram.com/bitigniters/) |
-| Discord | `webworld07` |
+<p>
+  <a href="https://www.linkedin.com/in/sanchayan-bera-915293359/"><img src="./assets/connect-linkedin.svg" width="235" alt="LinkedIn · Sanchayan Bera"></a>
+  <a href="https://x.com/SanchayanU"><img src="./assets/connect-x.svg" width="235" alt="X · @SanchayanU"></a>
+  <a href="https://www.instagram.com/Its_webworld/"><img src="./assets/connect-instagram.svg" width="235" alt="Instagram · @Its_webworld"></a>
+  <a href="https://discord.com/app"><img src="./assets/connect-discord.svg" width="235" alt="Discord · webworld07 · Open app"></a>
+</p>
+
+<p>
+  <a href="https://www.instagram.com/bitigniters/"><img src="./assets/connect-team-instagram.svg" width="235" alt="Team Instagram · @bitigniters"></a>
+</p>
+
+Discord username: `webworld07`
