@@ -31,6 +31,8 @@ This Python CLI spots mixed line endings without loading the whole file into mem
 
 ## GitHub activity
 
+[![GitHub activity snapshot · 306 contributions over the captured year](./assets/galaxy-calendar.svg)](https://github.com/SANCHAYAN7#contributions)
+
 [Repositories](https://github.com/SANCHAYAN7?tab=repositories) · [Contributions](https://github.com/SANCHAYAN7#contributions) · [Achievements](https://github.com/SANCHAYAN7?tab=achievements)
 
 ## Connect
