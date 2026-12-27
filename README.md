@@ -9,6 +9,8 @@
 
 ## About me
 
+<img src="./assets/section-about-me.svg" width="100%" alt="ABOUT ME">
+
 <img src="./assets/award.svg" width="100%" alt="Smart India Hackathon 2025 Winner">
 
 I'm Sanchayan, a Computer Science &amp; Engineering student. I build exam software and developer tools. I’m especially interested in how AI models work on connected devices.
@@ -16,6 +18,8 @@ I'm Sanchayan, a Computer Science &amp; Engineering student. I build exam softwa
 <img src="./assets/skills.svg" width="100%" alt="Python, Java, TypeScript and SQL">
 
 ## Projects
+
+<img src="./assets/section-projects.svg" width="100%" alt="PROJECTS">
 
 [![Quiznexa · Question banks, scheduling and live exams](./assets/exam.svg)](https://github.com/SANCHAYAN7/Quiz-and-Question-Bank-Application)
 
@@ -31,11 +35,15 @@ This Python CLI spots mixed line endings without loading the whole file into mem
 
 ## GitHub activity
 
+<img src="./assets/section-github-activity.svg" width="100%" alt="GITHUB ACTIVITY">
+
 [![GitHub activity snapshot · 306 contributions over the captured year](./assets/galaxy-calendar.svg)](https://github.com/SANCHAYAN7#contributions)
 
 [Repositories](https://github.com/SANCHAYAN7?tab=repositories) · [Contributions](https://github.com/SANCHAYAN7#contributions) · [Achievements](https://github.com/SANCHAYAN7?tab=achievements)
 
 ## Connect
+
+<img src="./assets/section-connect.svg" width="100%" alt="CONNECT">
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sanchayan-bera-915293359/"><img src="./assets/link-0.svg" width="47%" alt="LinkedIn · Sanchayan Bera"></a>
