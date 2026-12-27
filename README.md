@@ -1,4 +1,4 @@
-<img src="./assets/event-horizon.svg?v=4" width="100%" alt="Sanchayan Bera · AI and ML · IoT and Robotics · Full-stack developer">
+<img src="./assets/event-horizon.svg?v=5" width="100%" alt="Sanchayan Bera · AI and ML · IoT and Robotics · Full-stack developer">
 
 <p align="center">
   <a href="#projects">Projects</a> ·
