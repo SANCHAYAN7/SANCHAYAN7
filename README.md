@@ -1,4 +1,4 @@
-<img src="./assets/event-horizon.svg" width="100%" alt="Sanchayan Bera · AI and ML · IoT and Robotics · Full-stack developer">
+<table><tr><td width="80%"><img src="./assets/event-horizon.svg" width="100%" alt="Sanchayan Bera · AI and ML · IoT and Robotics · Full-stack developer"></td><td width="20%" align="center"><img src="https://avatars.githubusercontent.com/u/228168207?v=4" width="140" alt="Sanchayan Bera GitHub profile photo"></td></tr></table>
 
 <p align="center">
   <a href="#projects">Projects</a> ·
